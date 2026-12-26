@@ -1,7 +1,5 @@
 # ops-toolkit-usb
 
-# ops-toolkit-usb
-
 ## Overview
 This repository documents the creation and organization of a dedicated "Ops Toolkit" USB drive. This drive serves as a portable field kit for system recovery, OS provisioning, and offline technical reference.
 
